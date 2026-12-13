@@ -81,4 +81,4 @@ dialect, purges banned vocabulary, and runs the gate before delivering.
 CC BY-NC 4.0 — free to use, share and adapt for non-commercial purposes, with
 credit. Commercial use needs the author's permission. See [LICENSE](LICENSE).
 
-Built by MotionDSN.
+Built by ferdinand.
